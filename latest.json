@@ -1,0 +1,8 @@
+{
+  "build": 39,
+  "version": "1.0",
+  "notes": "Misspelled German meanings (\"unconventionell\") are corrected by themselves; Edit meanings has a pencil to correct any meaning.",
+  "iosManifest": "https://gogo6969.github.io/English-Learner-Builds/manifest-39.plist",
+  "macZip": "https://gogo6969.github.io/English-Learner-Builds/EnglishLearner-mac-39.zip",
+  "macSHA256": "6cad4d41ca04c152a1131fb34da050d1c472a98e5311a8faa4ad8c805ecdb9d8"
+}
